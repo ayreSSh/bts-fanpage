@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTS Fan Page</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #1a1a1a;
+            color: white;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .navbar {
+            background-color: #3d0c59 !important;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1617196038221-cd3f4ff17b3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1200') no-repeat center center;
+            background-size: cover;
+            text-align: center;
+            padding: 120px 20px;
+            position: relative;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(61, 12, 89, 0.7);
+        }
+
+        .hero h1,
+        .hero p {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: bold;
+        }
+
+        .card {
+            background-color: #2b0b3d;
+            border-radius: 10px;
+            text-align: center;
+            color: white;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        footer {
+            background-color: #3d0c59;
+            padding: 20px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark shadow sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">BTS Fan Page</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link active" href="#">Home</a>
+                    <a class="nav-link" href="#members">Members</a>
+                    <a class="nav-link" href="#">About BTS</a>
+                    <a class="nav-link" href="#">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+   
+    <section class="hero mb-5">
+        <div class="container">
+            <h1>Welcome to the BTS Fan Page</h1>
+            <p class="lead">Army, let's celebrate Bangtan Boys together!</p>
+            <a href="#members" class="btn btn-outline-light btn-lg mt-3">See Members</a>
+        </div>
+    </section>
+
+
+    <div class="container mb-5" id="members">
+        <h2 class="text-center mb-5">BTS Members</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <img src="jin.jpg" class="card-img-top" alt="Jin">
+                    <div class="card-body">
+                        <h5 class="card-title">Jin</h5>
+                        <p class="card-text">Vocalist</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <img src="suga.webp" class="card-img-top" alt="Suga">
+                    <div class="card-body">
+                        <h5 class="card-title">Suga</h5>
+                        <p class="card-text">Rapper</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <img src="jhope.jpg" class="card-img-top" alt="J-Hope">
+                    <div class="card-body">
+                        <h5 class="card-title">J-Hope</h5>
+                        <p class="card-text">Rapper / Dancer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <img src="rm.jpg" class="card-img-top" alt="RM">
+                    <div class="card-body">
+                        <h5 class="card-title">RM</h5>
+                        <p class="card-text">Leader / Rapper</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <img src="jimin.jpg" class="card-img-top" alt="Jimin">
+                    <div class="card-body">
+                        <h5 class="card-title">Jimin</h5>
+                        <p class="card-text">Vocalist / Dancer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <img src="Kim-Taehyung.jpg.webp" class="card-img-top" alt="V">
+                    <div class="card-body">
+                        <h5 class="card-title">V</h5>
+                        <p class="card-text">Vocalist</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <img src="jk.webp" class="card-img-top" alt="Jungkook">
+                    <div class="card-body">
+                        <h5 class="card-title">Jungkook</h5>
+                        <p class="card-text">Main Vocalist / Dancer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2026 BTS Fan Page. All rights reserved. 💜</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
